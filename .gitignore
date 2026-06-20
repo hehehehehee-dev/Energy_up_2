@@ -1,0 +1,87 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+pubspec.lock
+
+# Android
+android/.gradle
+android/.idea
+android/local.properties
+*.jks
+*.keystore
+
+# iOS
+ios/.symlinks/
+ios/.generated.
+ios/Flutter/.flutter-plugins
+ios/Flutter/.flutter-plugins-dependencies
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# macOS
+macos/.symlinks/
+macos/.generated.
+macos/Flutter/.flutter-plugins
+macos/Flutter/.flutter-plugins-dependencies
+
+# Web
+web/packages
+
+# Windows
+windows/flutter/generated_plugins.cmake
+windows/flutter/generated_plugins.cmake
+windows/flutter/generated_plugins/
+windows/.dart_tool/
+windows/flutter/.symlinks/
+windows/flutter/.generated.
+windows/build/
+
+# Linux
+linux/.symlinks/
+linux/.generated.
+linux/flutter/.flutter-plugins
+linux/flutter/.flutter-plugins-dependencies
+
+# Coverage
+coverage/
+
+# Symbols
+*.so
+*.dylib
+*.dll
+*.exe
+*.exe.a
+
+# Exceptions to above rules.
+!/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
+!/dev/ci/**/packages/**/.packages
+
+# Node modules (nếu dùng)
+node_modules/
+.pnpm-lock.yaml
+pnpm-lock.yaml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# IDE
+.idea/
+*.iml
+*.swp
+*.swo
+*.swn
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+.env
+.env.local
